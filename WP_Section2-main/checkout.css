@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('images/background_index.JPEG') no-repeat center center fixed;
+  background-size: cover;
+  color: #f2f2f2;
+}
+
+.checkout-wrapper {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 32px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.checkout-title {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+
+.cart-card {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  background-color:black;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 8px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+.product-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.cart-details p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #eee;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.checkout-summary {
+  margin-top: 32px;
+  padding: 20px;
+  background-color: #111;
+  border-radius: 12px;
+  text-align: right;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.checkout-form {
+  margin-top: 32px;
+  padding: 20px;
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.checkout-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+}
+
+
+.total-label {
+  font-size: 16px;
+  color: #ccc;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.checkout-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #8b0000, #a30000);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+.checkout-btn:hover {
+  background: linear-gradient(135deg, #a30000, #c00000);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}

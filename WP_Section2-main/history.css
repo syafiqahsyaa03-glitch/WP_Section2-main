@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('images/background_index.JPEG') no-repeat center center fixed;
+  background-size: cover;
+  color: #f2f2f2;
+}
+
+.history-wrapper {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 32px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.history-title {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.order-box {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.order-box h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.order-box p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #ddd;
+}
+
+/* Product card (same style as confirmation/checkout) */
+.cart-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+/* Smaller, consistent product images */
+.product-img {
+  width: 80px;   /* compact size */
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+.cart-details p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #eee;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Empty state */
+.no-results {
+  text-align: center;
+  font-size: 16px;
+  color: #ccc;
+}
+
+/* Kotak butang Home di bawah */
+.bottom-nav {
+  margin-top: 60px;
+  padding: 24px;
+  background-color: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+.home-button {
+  display: inline-block;
+  background-color: #444;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.home-button:hover {
+  background-color: #666;
+  transform: translateY(-2px);
+}
